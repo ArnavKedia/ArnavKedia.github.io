@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Arnav Kedia — Software Engineer</title>
+<style>
+:root{--bg:#fafaf7;--fg:#1c1c1a;--mute:#66665f;--card:#fff;--line:#e4e3dc;--acc:#2f5bea;--acc-soft:#e8edfd;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121214;--fg:#ececea;--mute:#9a9a93;--card:#1b1b1e;--line:#2d2d31;--acc:#8aa4ff;--acc-soft:#232a45}}
+:root[data-theme="dark"]{--bg:#121214;--fg:#ececea;--mute:#9a9a93;--card:#1b1b1e;--line:#2d2d31;--acc:#8aa4ff;--acc-soft:#232a45}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+nav{display:flex;gap:18px;flex-wrap:wrap;padding:18px 0;font-size:14px;border-bottom:1px solid var(--line)}
+nav a{color:var(--mute)}
+.hero{display:flex;gap:24px;align-items:center;padding:56px 0 40px;flex-wrap:wrap}
+.avatar{width:96px;height:96px;border-radius:50%;background:var(--acc-soft);color:var(--acc);display:grid;place-items:center;font-size:34px;font-weight:700;flex:none}
+h1{font-size:clamp(28px,6vw,42px);line-height:1.15;margin:0 0 6px}
+.role{color:var(--mute);margin:0 0 14px;font-size:18px}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{padding:9px 16px;border-radius:8px;border:1px solid var(--line);color:var(--fg);font-size:14px;background:var(--card)}
+.btn.p{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+section{padding:34px 0;border-top:1px solid var(--line)}
+h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:0 0 18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:16px}
+.card h3{margin:0 0 4px;font-size:18px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 10px}
+.card ul{margin:8px 0 0;padding-left:18px}.card li{margin-bottom:5px}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 4px}
+.tag{font-size:12px;padding:3px 10px;border-radius:99px;background:var(--acc-soft);color:var(--acc)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.grid .card{margin:0}.grid h3{font-size:15px;margin-bottom:8px}
+.stats{display:flex;gap:28px;flex-wrap:wrap}.stats b{display:block;font-size:24px}.stats span{color:var(--mute);font-size:13px}
+footer{padding:30px 0 40px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a></nav>
+
+<header class="hero" id="top">
+<div class="avatar" aria-hidden="true">AK</div>
+<div>
+<h1>Arnav Kedia</h1>
+<p class="role">Software Engineer · AI/ML &amp; Full-Stack</p>
+<div class="btns">
+<a class="btn p" href="#contact">Get in touch</a>
+<a class="btn" href="https://github.com/ArnavKedia">GitHub</a>
+<a class="btn" href="https://linkedin.com/in/arnav-kedia-475b882a9">LinkedIn</a>
+</div>
+</div>
+</header>
+
+<section id="about">
+<h2>About</h2>
+<p>I’m a final-year B.Tech student in Computer Science &amp; Engineering (AI &amp; ML) at Manipal University Jaipur. I build things across deep learning, computer vision, NLP and full-stack web development, from research-style models to products people can actually use.</p>
+<div class="stats">
+<div><b>7.75</b><span>GPA / 10</span></div>
+<div><b>3</b><span>featured projects</span></div>
+<div><b>Top 15</b><span>Xypher Hackathon (IEEE)</span></div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="card">
+<h3>Invoice Automation System</h3>
+<p class="meta">Oct 2026 – Present · In progress</p>
+<p>A web platform that turns scanned and photographed purchase invoices into structured, Tally-ready data for Indian businesses.</p>
+<ul>
+<li>Upload → OCR → PostgreSQL pipeline using Google Document AI, with custom row reconstruction and field structuring.</li>
+<li>Validation logic for GSTIN checksums, multi-page totals, discount rows and progress bills.</li>
+<li>React + Django dashboard to upload invoices and review extracted data.</li>
+<li>Tally Connector (Python agent with pairing code and job queue) linking the cloud app to TallyPrime.</li>
+</ul>
+<div class="tags"><span class="tag">Python</span><span class="tag">Django</span><span class="tag">PostgreSQL</span><span class="tag">React</span><span class="tag">Google Document AI</span><span class="tag">Tally</span></div>
+<div class="btns" style="margin-top:12px"><a class="btn" href="https://drive.google.com/file/d/1FTu53lwU4v81vYsjQa799CouRO4JicqA/view">▶ Watch demo</a><a class="btn" href="https://github.com/ArnavKedia/invoice-automation-showcase">View code</a></div>
+</div>
+
+<div class="card">
+<h3>AI Lip-Reading System</h3>
+<p class="meta">Deep learning · Computer vision</p>
+<p>Word-level visual speech recognition that predicts spoken words from silent video, trained on MIRACL-VC1.</p>
+<ul>
+<li>Hybrid 3D CNN + ResNet-18 + BiLSTM architecture in PyTorch for spatial and temporal lip-movement features.</li>
+<li>OpenCV and dlib preprocessing pipeline with real-time webcam inference.</li>
+<li>Evaluated with accuracy, WER and CER.</li>
+</ul>
+<div class="tags"><span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">OpenCV</span><span class="tag">dlib</span></div>
+<div class="btns" style="margin-top:12px"><a class="btn" href="https://github.com/ArnavKedia/AI-Lip-reading-system">View code</a></div>
+</div>
+
+<div class="card">
+<h3>Movie Recommendation System</h3>
+<p class="meta">Machine learning · Web app</p>
+<p>Content-based recommender on the TMDB 5000 Movies dataset.</p>
+<ul>
+<li>Combines overview, genres, keywords, cast and director into one feature, vectorized with CountVectorizer and ranked by cosine similarity.</li>
+<li>Streamlit app returning the top 5 similar movies with posters via the TMDB API.</li>
+</ul>
+<div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">scikit-learn</span><span class="tag">Streamlit</span></div>
+</div>
+<p>More code on <a href="https://github.com/ArnavKedia">GitHub</a>.</p>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="grid">
+<div class="card"><h3>Languages</h3>Python, SQL, Java, C++</div>
+<div class="card"><h3>Backend &amp; Tools</h3>Django, FastAPI, PostgreSQL, MongoDB, Git, GitHub, Linux</div>
+<div class="card"><h3>AI / ML</h3>PyTorch, TensorFlow, scikit-learn, OpenCV, Pandas, NumPy</div>
+<div class="card"><h3>Core Concepts</h3>DSA, DBMS, Operating Systems, Computer Networks, OOP</div>
+</div>
+</section>
+
+<section id="experience">
+<h2>Experience &amp; Leadership</h2>
+<div class="card">
+<h3>Head of Sponsorship and Curations</h3>
+<p class="meta">MUJ ACM SIGAI Chapter · Aug 2024 – Jun 2025</p>
+<ul>
+<li>Led the sponsorship team in approaching companies to secure partnerships for AI-focused events and hackathons.</li>
+<li>Negotiated sponsorship terms with industry professionals and managed all external communication.</li>
+</ul>
+</div>
+</section>
+
+<section id="credentials">
+<h2>Credentials</h2>
+<div class="grid">
+<div class="card"><h3>Certifications</h3>Microsoft Certified: Azure AI Fundamentals (AI-900)<br>Deep Learning — IIT Ropar (Elite)<br>Introduction to Machine Learning — IIT Madras (Elite)<br>Python Essentials 1 &amp; 2 — Cisco Networking Academy<br>Cybersecurity Fundamentals — IBM SkillsBuild<br>Red Hat System Administration I &amp; II (RH124 – RHA), Ver. 9.3</div>
+<div class="card"><h3>Achievements</h3>Top 15 teams, Xypher Hackathon by IEEE<br>School Leader, St. Michael’s School, Siliguri</div>
+<div class="card"><h3>Education</h3>B.Tech CSE (AI &amp; ML), Manipal University Jaipur, 2023–2027<br>Class XII: 87% · Class X: 96.40%</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Open to software engineering internships and entry-level roles.</p>
+<div class="btns">
+<a class="btn p" href="mailto:kediaarnav1866@gmail.com">kediaarnav1866@gmail.com</a>
+<a class="btn" href="tel:+919508583022">+91 95085 83022</a>
+<a class="btn" href="https://linkedin.com/in/arnav-kedia-475b882a9">LinkedIn</a>
+<a class="btn" href="https://github.com/ArnavKedia">GitHub</a>
+</div>
+</section>
+
+<footer>© 2026 Arnav Kedia</footer>
+</div>
+</body>
+</html>
